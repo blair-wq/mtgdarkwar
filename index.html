@@ -650,7 +650,7 @@ function terms(s){let w=s.toLowerCase().replace(/[^\p{L}\p{N} ]/gu," ").split(/\
 function score(e,ts){let s=0;ts.forEach(t=>{const re=new RegExp("\\b"+t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&"));if(re.test(e.hay.q))s+=5;else if(e.hay.q.includes(t))s+=3;if(re.test(e.hay.k))s+=3;if(e.hay.a.includes(t))s+=1});return s}
 function hl(html,ts){if(!ts.length)return html;const re=new RegExp("("+ts.filter(t=>t.length>2).map(t=>t.replace(/[.*+?^${}()|[\]\\]/g,"\\$&")).join("|")+")","gi");if(re.source==="()")return html;return html.split(/(<[^>]+>)/).map(p=>p.startsWith("<")?p:p.replace(re,"<mark>$1</mark>")).join("")}
 // ----- links to one answer, and ready-made messages for alliance chat -----
-const HOME="https://mtgdarkwar.com/";
+const HOME=/^https:/.test(location.href)?location.origin+"/":"https://mtgdarkwar.com/";
 {const seen={};QA.forEach(e=>{let s="q-"+e.q.toLowerCase().replace(/&/g," and ").replace(/['’]/g,"").replace(/[^a-z0-9]+/g,"-").replace(/^-|-$/g,"").slice(0,60).replace(/-$/,"");while(seen[s])s+="-2";seen[s]=1;e.slug=s})}
 const copyText=(txt,btn,ok)=>{const done=()=>{const o=btn.dataset.o||(btn.dataset.o=btn.textContent);btn.textContent=ok;btn.classList.add("ok");clearTimeout(btn._t);btn._t=setTimeout(()=>{btn.textContent=o;btn.classList.remove("ok")},3500)};
  const manual=()=>{const p=btn.closest(".acts");let x=p.querySelector("label");if(!x){x=document.createElement("label");x.innerHTML="<span></span><textarea readonly rows=3></textarea>";p.appendChild(x)}x.firstChild.textContent=T("cp");const a=x.lastChild;a.value=txt;a.focus();a.select()};

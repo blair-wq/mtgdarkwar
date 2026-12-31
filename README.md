@@ -7,3 +7,11 @@ A fan-made guide, not affiliated with the makers of Dark War Survival.
 
 ## Weekly reports
 Save each one as `reports/YYYY-MM-DD.json` (same shape as the existing file, one entry per language), then add its date at the front of `REPORTS` in `index.html`. The first date is "this week's report"; the rest appear under Previous reports.
+
+## Coming up and Mutant of the Week
+Both live in `home.json`.
+- `events`: `{"t":13,"at":"2027-01-02T12:00","mins":60,"round":1}`. `t` is the topic number (13 Frankenstein, 14 Capital Clash, 15 Territory and Armoury, 17 Black Gold, 18 Muta Beasts). `at` is server time (server midnight is 02:00 UTC). `round` is optional. Past events drop off by themselves, and the card hides when there are none.
+- `mutant`: `{"name":"...","art":"fox","why":{"en":"...","de":"..."}}`. `art` is a picture in `media/art`. Use `null` before there is a winner.
+
+## Searches that found nothing
+`functions/api/missed.js` counts them in a Cloudflare D1 database bound to the Pages project as `DB`. `searches.html` shows them to anyone with the private link.

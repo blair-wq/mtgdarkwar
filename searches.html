@@ -1,0 +1,11 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><title>What people couldn't find</title>
+<style>body{margin:0;background:#160818;color:#fff3dc;font:600 16px/1.5 system-ui,sans-serif}main{max-width:560px;margin:0 auto;padding:28px 18px}h1{color:#ffd08f;font-size:26px;margin:0 0 8px}table{width:100%;border-collapse:collapse;margin-top:18px}th,td{text-align:start;padding:10px 6px;border-bottom:1px solid #6b4326}th{color:#f3b06a}td:nth-child(2){font-variant-numeric:tabular-nums}</style></head>
+<body><main><h1>What people couldn't find</h1><p id="m">Loading...</p><table hidden><thead><tr><th>Search</th><th>Times</th><th>Language</th><th>Last</th></tr></thead><tbody></tbody></table></main>
+<script>
+const m=document.getElementById("m"),t=document.querySelector("table");
+fetch("/api/missed",{headers:{"x-key":location.hash.slice(1)}}).then(r=>{if(r.status===403){m.textContent="This page needs Blair's private link.";return}return r.json().then(d=>{
+ if(!d.ready){m.textContent="The counter isn't switched on yet.";return}
+ if(!d.rows.length){m.textContent="Nothing yet. Searches with no answer will show up here.";return}
+ m.textContent="Searches on the guide that found no answer, most common first.";t.hidden=false;
+ d.rows.forEach(r=>{const tr=document.createElement("tr");[r.q,r.n,r.l,r.last].forEach(v=>{const c=document.createElement("td");c.textContent=v;tr.appendChild(c)});t.tBodies[0].appendChild(tr)})})}).catch(()=>{m.textContent="Couldn't load. Try again in a minute."});
+</script></body></html>

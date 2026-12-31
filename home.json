@@ -160,6 +160,62 @@
      "zh": "她把MtG攻略做得太棒了。",
      "zh-TW": "她把MtG攻略做得太棒了。"
     }
+   },
+   {
+    "id": "myst",
+    "name": "Myst",
+    "art": "myst",
+    "votes": 1,
+    "why": {
+     "en": "The heart of the lab! Always first to help, always friendly, and never fails to make Blairxx smile.",
+     "es": "¡El corazón del laboratorio! Siempre ayuda antes que nadie, con total amabilidad, y nunca falla en sacarle una sonrisa a Blairxx.",
+     "pt": "O coração do laboratório! Sempre ajuda antes de todo mundo, com muita simpatia, e nunca deixa de fazer Blairxx sorrir.",
+     "fr": "Le cœur du labo ! Toujours là pour aider, toujours aimable, et ne manque jamais de faire sourire Blairxx.",
+     "de": "Das Herz des Labors! Hilft immer als Erstes, ist immer freundlich und zaubert Blairxx jedes Mal ein Lächeln ins Gesicht.",
+     "nl": "Het hart van het lab! Helpt altijd als eerste, is altijd vriendelijk en tovert steevast een glimlach op Blairxx' gezicht.",
+     "it": "Il cuore del laboratorio! Aiuta sempre prima di chiunque altro, con grande gentilezza, e riesce sempre a far sorridere Blairxx.",
+     "pl": "Serce laboratorium! Zawsze pomaga w pierwszej kolejności, z ogromną życzliwością, i za każdym razem wywołuje uśmiech u Blairxx.",
+     "hu": "A labor szíve! Mindig elsőként segít, mindig barátságos, és mindig mosolyt csal Blairxx arcára.",
+     "ru": "Сердце лаборатории! Всегда приходит на помощь, всегда с добром и неизменно заставляет Blairxx улыбаться.",
+     "tr": "Laboratuvarın kalbi! Yardıma hep ilk koşan, hep güler yüzlü ve Blairxx'i her seferinde gülümsetiyor.",
+     "ar": "قلب المختبر! مساعدة دائمة ولطف لا ينتهي، وابتسامة مضمونة على وجه Blairxx في كل مرة.",
+     "vi": "Trái tim của phòng thí nghiệm! Luôn giúp đỡ đầu tiên, luôn thân thiện và lúc nào cũng khiến Blairxx mỉm cười.",
+     "id": "Jantungnya lab! Selalu paling dulu membantu, selalu ramah, dan tak pernah gagal membuat Blairxx tersenyum.",
+     "sw": "Moyo wa maabara! Daima wa kwanza kusaidia, daima mkarimu, na kila mara humfanya Blairxx atabasamu.",
+     "th": "หัวใจของแล็บ! ช่วยเหลือเป็นคนแรกเสมอ เป็นมิตรเสมอ และทำให้ Blairxx ยิ้มได้ทุกครั้ง",
+     "ja": "ラボの心臓！いつも真っ先に助けてくれて、いつも優しくて、必ずBlairxxを笑顔にしてくれます。",
+     "ko": "연구소의 심장! 언제나 가장 먼저 도와주고, 늘 다정하고, Blairxx를 꼭 웃게 만들어요.",
+     "zh": "实验室的灵魂！总是第一个伸出援手，总是那么友善，每次都能让Blairxx笑起来。",
+     "zh-TW": "實驗室的靈魂！總是第一個伸出援手，總是那麼友善，每次都能讓Blairxx笑起來。"
+    }
+   },
+   {
+    "id": "rigel",
+    "name": "Rigel",
+    "art": null,
+    "votes": 1,
+    "why": {
+     "en": "Smashed past level 30 and into Industry Level 1! That takes serious grind, and the whole lab is cheering.",
+     "es": "¡Superó el nivel 30 a lo grande y llegó al nivel industrial 1! Eso exige muchísimo esfuerzo, y todo el laboratorio lo celebra.",
+     "pt": "Passou do nível 30 com tudo e chegou ao nível industrial 1! Isso exige muito esforço, e o laboratório inteiro está comemorando.",
+     "fr": "Niveau 30 pulvérisé, place au niveau industriel 1 ! Il faut un sacré travail pour y arriver, et tout le labo applaudit.",
+     "de": "Mit Vollgas über Stufe 30 hinaus zur Industriestufe 1! Dahinter steckt richtig viel Arbeit, und das ganze Labor jubelt.",
+     "nl": "Knalhard voorbij level 30 en door naar industrieniveau 1! Daar zit serieus veel werk in, en het hele lab juicht.",
+     "it": "Ha superato di slancio il livello 30 e raggiunto il livello industriale 1! Ci vuole un impegno enorme, e tutto il laboratorio festeggia.",
+     "pl": "Poziom 30 pokonany, a teraz poziom przemysłowy 1! To wymaga ogromu pracy, a całe laboratorium bije brawo.",
+     "hu": "Átrobogott a 30. szinten, és elérte: ipari szint 1! Ehhez rengeteg munka kell, az egész labor ünnepel.",
+     "ru": "30-й уровень позади, впереди новая высота: промышленный уровень 1! За этим стоит огромный труд, и вся лаборатория аплодирует.",
+     "tr": "30. seviyeyi ezip geçti ve ulaştı: endüstri seviyesi 1! Bu ciddi emek ister, tüm laboratuvar alkışlıyor.",
+     "ar": "تجاوز المستوى 30 بقوة ووصول إلى المستوى الصناعي 1! هذا يتطلب جهداً هائلاً، والمختبر كله يحتفل.",
+     "vi": "Vượt mạnh qua cấp 30 và chạm tới cấp công nghiệp 1! Phải cày rất nhiều mới được, và cả phòng thí nghiệm đang reo hò.",
+     "id": "Melesat melewati level 30 dan mencapai level industri 1! Butuh kerja keras luar biasa, dan seluruh lab bersorak.",
+     "sw": "Amevuka kiwango cha 30 kwa kishindo na kufikia kiwango cha viwanda 1! Hilo linahitaji juhudi kubwa, na maabara yote inashangilia.",
+     "th": "ทะลุเลเวล 30 ไปถึงเลเวลอุตสาหกรรม 1 แล้ว! ต้องทุ่มเทมากจริง ๆ และทั้งแล็บกำลังส่งเสียงเชียร์",
+     "ja": "レベル30を突破して、ついに産業レベル1へ！並大抵の努力ではできません。ラボ全員が拍手しています。",
+     "ko": "30레벨을 돌파하고 산업 레벨 1에 도달했어요! 정말 엄청난 노력이 필요한 일이라 연구소 전체가 환호하고 있어요.",
+     "zh": "一路冲破30级，达到工业等级1！这需要大量的努力，整个实验室都在为此欢呼。",
+     "zh-TW": "一路衝破30級，達到工業等級1！這需要大量的努力，整個實驗室都在為此歡呼。"
+    }
    }
   ]
  }

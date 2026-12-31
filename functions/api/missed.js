@@ -11,7 +11,9 @@ export async function onRequestPost({ request, env }) {
   try { b = await request.json(); } catch { return none(400); }
   if (typeof b?.q !== "string" || typeof b?.l !== "string") return none(400);
   const q = b.q.trim().toLowerCase().replace(/\s+/g, " ");
-  if (q.length < 3 || q.length > 60 || /@|\d{5}/.test(q) || !/^[a-z]{2}(-TW)?$/.test(b.l)) return none(400);
+  // a question someone chose to send can be longer and hold numbers; a search that was only counted cannot
+  const max = b.ask === true ? 140 : 60, bad = b.ask === true ? /@|\d{9}/ : /@|\d{5}/;
+  if (q.length < 3 || q.length > max || bad.test(q) || !/^[a-z]{2}(-TW)?$/.test(b.l)) return none(400);
   await table(env.DB);
   await env.DB.prepare(
     "INSERT INTO missed (q, l, n, last) SELECT ?1, ?2, 1, date('now') WHERE (SELECT COUNT(*) FROM missed) < 3000 OR EXISTS (SELECT 1 FROM missed WHERE q = ?1 AND l = ?2) ON CONFLICT (q, l) DO UPDATE SET n = n + 1, last = date('now')"

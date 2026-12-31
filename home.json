@@ -27,26 +27,86 @@
     "art": "emme",
     "votes": 2,
     "why": {
-     "en": "Our unsung hero. She's always supportive and encourages everyone to do their research.",
-     "es": "Nuestra heroína en la sombra. Siempre apoya a todos y nos anima a hacer la investigación.",
-     "pt": "Nossa heroína discreta. Está sempre apoiando e incentivando todos a fazer as pesquisas.",
-     "fr": "Notre héroïne de l'ombre. Elle soutient toujours tout le monde et nous encourage à faire nos recherches.",
-     "de": "Unsere stille Heldin. Sie unterstützt immer alle und motiviert uns zur Forschung.",
-     "nl": "Onze stille heldin. Ze steunt iedereen altijd en moedigt ons aan om onderzoek te doen.",
-     "it": "La nostra eroina silenziosa. Ci sostiene sempre e incoraggia tutti a fare le ricerche.",
-     "pl": "Nasza cicha bohaterka. Zawsze wspiera i zachęca wszystkich do badań.",
-     "hu": "A csendes hősünk. Mindig támogat, és mindenkit kutatásra biztat.",
-     "ru": "Наша незаметная героиня. Всегда поддерживает и вдохновляет всех заниматься исследованиями.",
-     "tr": "Gizli kahramanımız. Her zaman destek oluyor ve herkesi araştırma yapmaya teşvik ediyor.",
-     "ar": "بطلتنا المجهولة. تدعم الجميع دائماً وتشجعهم على إجراء الأبحاث.",
-     "vi": "Người hùng thầm lặng của chúng ta. Cô ấy luôn ủng hộ và khuyến khích mọi người nghiên cứu.",
-     "id": "Pahlawan tanpa tanda jasa kita. Dia selalu mendukung dan menyemangati semua orang untuk riset.",
-     "sw": "Shujaa wetu asiyesifiwa. Yeye hutusaidia kila wakati na huwatia moyo wote kufanya utafiti.",
-     "th": "ฮีโร่ผู้อยู่เบื้องหลังของเรา เธอคอยสนับสนุนและให้กำลังใจทุกคนทำวิจัยเสมอ",
-     "ja": "縁の下のヒーロー。いつもみんなを支え、研究を進めるよう励ましてくれます。",
-     "ko": "숨은 영웅이에요. 늘 모두를 응원하고 연구를 하도록 격려해 줘요.",
-     "zh": "我们的幕后英雄。她一直支持大家，鼓励大家做研究。",
-     "zh-TW": "我們的幕後英雄。她一直支持大家，鼓勵大家做研究。"
+     "en": [
+      "Our unsung hero! She's always there to support everyone.",
+      "She keeps encouraging us all to do our research, and it really pays off."
+     ],
+     "es": [
+      "¡Nuestra heroína en la sombra! Siempre está ahí para apoyar a todos.",
+      "Siempre nos anima a hacer la investigación, y vaya si se nota."
+     ],
+     "pt": [
+      "Nossa heroína discreta! Está sempre pronta para apoiar todo mundo.",
+      "Ela sempre incentiva a gente a fazer as pesquisas, e vale muito a pena."
+     ],
+     "fr": [
+      "Notre héroïne de l'ombre ! Elle est toujours là pour soutenir tout le monde.",
+      "Elle nous encourage sans cesse à faire nos recherches, et ça paie vraiment."
+     ],
+     "de": [
+      "Unsere stille Heldin! Sie ist immer für alle da.",
+      "Sie motiviert uns ständig zur Forschung, und das zahlt sich wirklich aus."
+     ],
+     "nl": [
+      "Onze stille heldin! Ze staat altijd klaar om iedereen te steunen.",
+      "Ze moedigt ons steeds aan om onderzoek te doen, en dat loont echt."
+     ],
+     "it": [
+      "La nostra eroina silenziosa! È sempre pronta a sostenere tutti.",
+      "Ci incoraggia sempre a fare le ricerche, e i risultati si vedono."
+     ],
+     "pl": [
+      "Nasza cicha bohaterka! Zawsze gotowa wesprzeć każdego.",
+      "Ciągle zachęca nas do badań i to naprawdę się opłaca."
+     ],
+     "hu": [
+      "A csendes hősünk! Mindig ott van, hogy mindenkit támogasson.",
+      "Folyton kutatásra biztat minket, és ez tényleg megéri."
+     ],
+     "ru": [
+      "Наша незаметная героиня! Она всегда готова поддержать каждого.",
+      "Она постоянно вдохновляет нас заниматься исследованиями, и это правда окупается."
+     ],
+     "tr": [
+      "Gizli kahramanımız! Herkese destek olmak için her zaman yanımızda.",
+      "Bizi sürekli araştırma yapmaya teşvik ediyor ve bu gerçekten işe yarıyor."
+     ],
+     "ar": [
+      "بطلتنا المجهولة! موجودة دائماً لدعم الجميع.",
+      "تشجعنا باستمرار على إجراء الأبحاث، والنتيجة تستحق فعلاً."
+     ],
+     "vi": [
+      "Người hùng thầm lặng của chúng ta! Cô ấy luôn sẵn sàng hỗ trợ mọi người.",
+      "Cô ấy luôn khuyến khích chúng ta nghiên cứu, và điều đó thật sự đáng giá."
+     ],
+     "id": [
+      "Pahlawan tanpa tanda jasa kita! Dia selalu ada untuk mendukung semua orang.",
+      "Dia terus menyemangati kita untuk riset, dan hasilnya benar-benar terasa."
+     ],
+     "sw": [
+      "Shujaa wetu asiyesifiwa! Yupo kila wakati kumsaidia kila mtu.",
+      "Anatutia moyo kila mara kufanya utafiti, na inalipa kweli."
+     ],
+     "th": [
+      "ฮีโร่ผู้อยู่เบื้องหลังของเรา! เธอพร้อมสนับสนุนทุกคนเสมอ",
+      "เธอคอยให้กำลังใจพวกเราทำวิจัยอยู่ตลอด และมันคุ้มค่าจริง ๆ"
+     ],
+     "ja": [
+      "縁の下のヒーロー！いつもみんなを支えてくれます。",
+      "いつも研究を進めるよう励ましてくれて、その成果がしっかり出ています。"
+     ],
+     "ko": [
+      "숨은 영웅이에요! 언제나 모두를 든든하게 도와줘요.",
+      "늘 연구를 하도록 격려해 주는데, 정말 효과가 있어요."
+     ],
+     "zh": [
+      "我们的幕后英雄！她总是支持着每一个人。",
+      "她一直鼓励大家做研究，效果真的很好。"
+     ],
+     "zh-TW": [
+      "我們的幕後英雄！她總是支持著每一個人。",
+      "她一直鼓勵大家做研究，效果真的很好。"
+     ]
     }
    },
    {
@@ -55,26 +115,86 @@
     "art": "wolf",
     "votes": 2,
     "why": {
-     "en": "He's so helpful with march setups, and with what to research and upgrade first. One person's CP jumped a ton!",
-     "es": "Ayuda muchísimo con la configuración de las marchas y con qué investigar y mejorar primero. ¡A una persona le subió un montón el CP!",
-     "pt": "Ele ajuda muito com a formação das marchas e com o que pesquisar e melhorar primeiro. O CP de uma pessoa disparou!",
-     "fr": "Il aide énormément pour la configuration des marches et pour savoir quoi rechercher et améliorer en premier. Le CP d'un membre a bondi !",
-     "de": "Er hilft super bei der Marsch-Aufstellung und dabei, was man zuerst erforschen und verbessern sollte. Bei jemandem ist die CP richtig in die Höhe geschossen!",
-     "nl": "Hij helpt enorm met marsopstellingen en met wat je eerst moet onderzoeken en upgraden. Bij iemand schoot de CP omhoog!",
-     "it": "È di grande aiuto con la formazione delle marce e con cosa ricercare e migliorare per primo. A una persona il CP è schizzato in alto!",
-     "pl": "Bardzo pomaga w ustawianiu marszów i w tym, co najpierw badać i ulepszać. Jednej osobie CP mocno podskoczyło!",
-     "hu": "Rengeteget segít a menetek összeállításában, és abban, mit érdemes először kutatni és fejleszteni. Valakinek hatalmasat ugrott a CP-je!",
-     "ru": "Он очень помогает с расстановкой маршей и с тем, что исследовать и улучшать в первую очередь. У одного игрока CP сильно подскочил!",
-     "tr": "Yürüyüş dizilişlerinde ve önce neyin araştırılıp yükseltileceği konusunda çok yardımcı oluyor. Birinin CP'si resmen fırladı!",
-     "ar": "يساعد كثيراً في ترتيب المسيرات وفي تحديد ما يجب بحثه وترقيته أولاً. قفزت قوة CP لدى أحد الأعضاء كثيراً!",
-     "vi": "Anh ấy giúp rất nhiều về cách xếp đội quân và nên nghiên cứu, nâng cấp gì trước. CP của một người đã tăng vọt!",
-     "id": "Dia sangat membantu soal susunan march dan apa yang perlu diriset dan ditingkatkan dulu. CP satu orang langsung melonjak!",
-     "sw": "Anasaidia sana kupanga vikosi na kuchagua cha kutafiti na kuboresha kwanza. CP ya mtu mmoja iliruka sana!",
-     "th": "เขาช่วยได้มากเรื่องการจัดทัพ และแนะนำว่าควรวิจัยและอัปเกรดอะไรก่อน มีคนหนึ่ง CP พุ่งขึ้นเยอะมาก!",
-     "ja": "部隊の編成や、何を先に研究・強化すべきかを親切に教えてくれます。CPが一気に上がった人も！",
-     "ko": "부대 편성은 물론 무엇을 먼저 연구하고 업그레이드할지 정말 잘 도와줘요. CP가 엄청나게 오른 사람도 있어요!",
-     "zh": "他在队列配置，以及先研究、先升级什么方面帮了大忙。有人的CP涨了一大截！",
-     "zh-TW": "他在隊列配置，以及先研究、先升級什麼方面幫了大忙。有人的CP漲了一大截！"
+     "en": [
+      "He's so helpful with march setups, and with what to research and upgrade first.",
+      "One person's CP jumped a ton thanks to him!"
+     ],
+     "es": [
+      "Ayuda muchísimo con la configuración de las marchas y con qué investigar y mejorar primero.",
+      "¡Gracias a él, a una persona le subió un montón el CP!"
+     ],
+     "pt": [
+      "Ele ajuda muito com a formação das marchas e com o que pesquisar e melhorar primeiro.",
+      "Graças a ele, o CP de uma pessoa disparou!"
+     ],
+     "fr": [
+      "Il aide énormément pour la configuration des marches et pour savoir quoi rechercher et améliorer en premier.",
+      "Grâce à lui, le CP d'un membre a bondi !"
+     ],
+     "de": [
+      "Er hilft super bei der Marsch-Aufstellung und dabei, was man zuerst erforschen und verbessern sollte.",
+      "Dank ihm ist die CP bei jemandem richtig in die Höhe geschossen!"
+     ],
+     "nl": [
+      "Hij helpt enorm met marsopstellingen en met wat je eerst moet onderzoeken en upgraden.",
+      "Dankzij hem schoot bij iemand de CP omhoog!"
+     ],
+     "it": [
+      "È di grande aiuto con la formazione delle marce e con cosa ricercare e migliorare per primo.",
+      "Grazie a lui, a una persona il CP è schizzato in alto!"
+     ],
+     "pl": [
+      "Bardzo pomaga w ustawianiu marszów i w tym, co najpierw badać i ulepszać.",
+      "Dzięki niemu jednej osobie CP mocno podskoczyło!"
+     ],
+     "hu": [
+      "Rengeteget segít a menetek összeállításában, és abban, mit érdemes először kutatni és fejleszteni.",
+      "Neki köszönhetően valakinek hatalmasat ugrott a CP-je!"
+     ],
+     "ru": [
+      "Он очень помогает с расстановкой маршей и с тем, что исследовать и улучшать в первую очередь.",
+      "Благодаря ему у одного игрока CP сильно подскочил!"
+     ],
+     "tr": [
+      "Yürüyüş dizilişlerinde ve önce neyin araştırılıp yükseltileceği konusunda çok yardımcı oluyor.",
+      "Onun sayesinde birinin CP'si resmen fırladı!"
+     ],
+     "ar": [
+      "يساعد كثيراً في ترتيب المسيرات وفي تحديد ما يجب بحثه وترقيته أولاً.",
+      "بفضله قفزت قوة CP لدى أحد الأعضاء كثيراً!"
+     ],
+     "vi": [
+      "Anh ấy giúp rất nhiều về cách xếp đội quân và nên nghiên cứu, nâng cấp gì trước.",
+      "Nhờ anh ấy, CP của một người đã tăng vọt!"
+     ],
+     "id": [
+      "Dia sangat membantu soal susunan march dan apa yang perlu diriset dan ditingkatkan dulu.",
+      "Berkat dia, CP satu orang langsung melonjak!"
+     ],
+     "sw": [
+      "Anasaidia sana kupanga vikosi na kuchagua cha kutafiti na kuboresha kwanza.",
+      "Kwa msaada wake, CP ya mtu mmoja iliruka sana!"
+     ],
+     "th": [
+      "เขาช่วยได้มากเรื่องการจัดทัพ และแนะนำว่าควรวิจัยและอัปเกรดอะไรก่อน",
+      "เพราะเขา มีคนหนึ่ง CP พุ่งขึ้นเยอะมาก!"
+     ],
+     "ja": [
+      "部隊の編成や、何を先に研究・強化すべきかを親切に教えてくれます。",
+      "彼のおかげでCPが一気に上がった人もいます！"
+     ],
+     "ko": [
+      "부대 편성은 물론 무엇을 먼저 연구하고 업그레이드할지 정말 잘 도와줘요.",
+      "덕분에 CP가 엄청나게 오른 사람도 있어요!"
+     ],
+     "zh": [
+      "他在队列配置，以及先研究、先升级什么方面帮了大忙。",
+      "多亏了他，有人的CP涨了一大截！"
+     ],
+     "zh-TW": [
+      "他在隊列配置，以及先研究、先升級什麼方面幫了大忙。",
+      "多虧了他，有人的CP漲了一大截！"
+     ]
     }
    },
    {

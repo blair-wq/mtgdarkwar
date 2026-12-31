@@ -1,4 +1,4 @@
-import { isR4 } from "../_key.js";
+import { isBlair, isR4 } from "../_key.js";
 // Searches that found nothing. Stores the words, the language and a count. Nothing about the person.
 // Needs a D1 database bound to the Pages project as DB. Without it, this quietly does nothing.
 const none = (status = 204) => new Response(null, { status });
@@ -25,4 +25,15 @@ export async function onRequestGet({ request, env }) {
   await table(env.DB);
   const { results } = await env.DB.prepare("SELECT q, l, n, last FROM missed ORDER BY n DESC, last DESC LIMIT 200").all();
   return Response.json({ ready: true, rows: results }, { headers: { "cache-control": "no-store" } });
+}
+
+// Blair only: clear a search once it has an answer.
+export async function onRequestPut({ request, env }) {
+  if (!(await isBlair(request))) return none(403);
+  if (!env.DB) return none(503);
+  let b;
+  try { b = await request.json(); } catch { return none(400); }
+  if (typeof b?.q !== "string" || typeof b?.l !== "string") return none(400);
+  await env.DB.prepare("DELETE FROM missed WHERE q = ?1 AND l = ?2").bind(b.q, b.l).run();
+  return none();
 }

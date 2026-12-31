@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#160818"><title>The ZooLab desk</title><link rel="icon" type="image/png" href="icon.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link href="https://fonts.googleapis.com/css2?family=Kaushan+Script&family=Patua+One&family=Nunito:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--brush:'Kaushan Script',cursive;--sign:'Patua One',serif;--claw:#8fe03a;--ink:#1a0c04;--cream:#fff3dc;--gold:#ffd08f;--mist:#d8c9b0}
+*{box-sizing:border-box}[hidden]{display:none!important}
+body{margin:0;min-height:100vh;color:var(--cream);font:700 16px/1.45 Nunito,system-ui,sans-serif;background:radial-gradient(ellipse 90% 420px at 50% 260px,#5a1450 0,rgba(90,20,80,0) 75%),#160818}
+.top{display:block;width:100%;max-width:560px;margin:0 auto;-webkit-mask:linear-gradient(#000 82%,transparent);mask:linear-gradient(#000 82%,transparent)}
+main{max-width:560px;margin:0 auto;padding:6px 16px calc(env(safe-area-inset-bottom) + 48px)}
+.plate{display:flex;align-items:center;gap:14px;padding:12px 16px 12px 12px;border-radius:8px;border:3px solid #0b0604;background:linear-gradient(180deg,rgba(255,228,186,.3),transparent 24%,transparent 72%,rgba(60,22,4,.5)),url(media/rust.jpg) -90px 0/340px;box-shadow:0 0 0 2px #a9622c,0 7px 0 2px #070402;color:var(--ink)}
+.face{flex:none;width:72px;height:72px;border-radius:50%;padding:3px;background:#0b0604}.face img{display:block;width:100%;height:100%;object-fit:cover;border-radius:50%}
+h1{font:400 30px/1.1 var(--brush);margin:0}.plate p{margin:4px 0 0;font:400 15px/1.3 var(--sign)}
+h2{font:400 30px/1.15 var(--brush);color:var(--gold);text-shadow:0 3px 0 #0b0604;margin:34px 2px 2px}.say{margin:0 2px 12px;color:var(--mist)}
+.nom{margin-top:16px;padding:14px 16px 16px;border-radius:8px;border:3px solid #a2673a;background:url(media/iron.jpg) center/cover,#1d130c;box-shadow:0 0 0 2px #0b0604,0 6px 0 2px #070402;overflow-wrap:anywhere}
+.who{display:flex;gap:14px;align-items:center}.who .face{width:58px;height:58px}.who b{display:block;font:400 21px/1.2 var(--sign);color:var(--gold)}.who small,.nom .ok{font-size:14px;color:var(--mist)}.nom>p{margin:12px 0 0}.nom .ok{color:var(--claw);font:400 16px var(--sign)}
+label{display:block;margin-top:14px;font:400 15px var(--sign);color:#f3b06a}select{display:block;width:100%;margin-top:6px;min-height:46px;padding:8px 12px;border-radius:6px;border:2px solid #a9622c;background:#fdf0dd;color:var(--ink);font:800 16px Nunito,sans-serif}
+.row{display:flex;flex-wrap:wrap;gap:10px;margin-top:14px}button{cursor:pointer;min-height:46px;padding:8px 16px;border:0;border-radius:6px;font:400 16px var(--sign);background:transparent;color:var(--cream);box-shadow:inset 0 0 0 2px #a9622c}.go{flex:1;background:var(--claw);color:#0f1a02;box-shadow:none}button:disabled{opacity:.5}button:focus-visible,select:focus-visible,a:focus-visible{outline:3px solid #ff8fcb;outline-offset:3px}
+ul{list-style:none;margin:0;padding:4px 16px 6px;border-radius:8px;border:3px solid #0b0604;background:linear-gradient(180deg,rgba(255,228,186,.3),transparent 60px),url(media/rust.jpg) -40px 0/340px;box-shadow:0 0 0 2px #a9622c,0 7px 0 2px #070402;color:var(--ink)}
+li{display:flex;align-items:center;gap:12px;padding:11px 0;overflow-wrap:anywhere}li+li{border-top:1px solid rgba(26,12,4,.35)}li i{flex:none;min-width:46px;padding:7px 8px;border-radius:6px;background:#160b05;color:var(--cream);text-align:center;font:400 18px/1 var(--sign)}li span{flex:1;min-width:0;font:400 18px/1.25 var(--sign)}li small{display:block;font:800 14px/1.4 Nunito,sans-serif;color:#3a1c08}li button{min-height:44px;padding:6px 12px;color:var(--ink);box-shadow:inset 0 0 0 2px #3a1c08}li button:focus-visible{outline-color:#160b05}
+.home{display:inline-flex;align-items:center;min-height:44px;margin-top:30px;padding:8px 14px;border-radius:6px;border:2px solid #a9622c;background:url(media/rust.jpg) 0 0/300px;color:var(--ink);font:400 16px var(--sign);text-decoration:none}
+</style></head>
+<body><img class="top" src="media/header-crew6.jpg" alt="The MtG Mutagen ZooLab mutant crew"><main>
+<div class="plate"><span class="face"><img id="pic" src="media/art/tarsier.jpg" alt=""></span><div><h1 id="hi">The ZooLab desk</h1><p id="sub">Checking your lab pass...</p></div></div>
+<section id="votes" hidden><h2>Votes to count</h2><p class="say" id="nm" role="status"></p><div id="nl"></div></section>
+<section id="miss" hidden><h2>What people couldn't find</h2><p class="say" id="m" role="status"></p><ul id="ml" hidden></ul></section>
+<a class="home" href="/">Back to the guide</a></main>
+<script>
+// The private link unlocks this phone once. After that plain /search works, and the pass is taken out of the address bar.
+const HASH=location.hash.slice(1);let kept="";try{kept=localStorage.getItem("lab-pass")||""}catch(e){}
+const KEY=HASH||kept;
+function remember(){if(!HASH)return;try{if(boss||!kept)localStorage.setItem("lab-pass",HASH);if(localStorage.getItem("lab-pass"))history.replaceState(null,"",location.pathname)}catch(e){}}
+const $=i=>document.getElementById(i);let boss=false;
+const el=(t,txt,c)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e};
+const btn=(t,c,fn)=>{const b=el("button",t,c);b.type="button";b.onclick=()=>fn(b);return b};
+const face=a=>{const f=el("span",null,"face"),i=el("img");i.src="media/art/"+(a||"spider2")+".jpg";i.alt="";f.append(i);return f};
+const hdr=()=>({"x-key":KEY,"content-type":"application/json"});
+const LN={en:"English",es:"Spanish",pt:"Portuguese",fr:"French",de:"German",nl:"Dutch",it:"Italian",pl:"Polish",hu:"Hungarian",ru:"Russian",tr:"Turkish",ar:"Arabic",vi:"Vietnamese",id:"Indonesian",sw:"Swahili",th:"Thai",ja:"Japanese",ko:"Korean",zh:"Simplified Chinese","zh-TW":"Traditional Chinese"};
+const day=s=>new Date(s.replace(" ","T")+(s.length>10?"Z":"T12:00Z")).toLocaleDateString("en-GB",{day:"numeric",month:"short"});
+const same=(a,b)=>a.trim().toLowerCase()===b.trim().toLowerCase();
+async function put(url,b,x,say,again){x.disabled=true;const r=await fetch(url,{method:"PUT",headers:hdr(),body:JSON.stringify(b)}).catch(()=>null);if(!r||!r.ok){x.disabled=false;$(say).textContent="That didn't save. Try again.";return}again()}
+async function noms(){try{
+ const v=(await(await fetch("home.json",{cache:"no-cache"})).json()).vote,r=await fetch("/api/nominate?all=1&round="+(v?v.round:"2000-01-01"),{headers:hdr()});
+ if(r.status===403)return;boss=true;$("votes").hidden=false;$("pic").src="media/art/fox-wide.jpg";$("hi").textContent="Blair's lab desk";$("sub").textContent="Count the votes and see what's missing";
+ if(!r.ok)throw 0;const nl=$("nl");if(!v){$("nm").textContent="No vote is running right now.";nl.replaceChildren();return}
+ const rows=await r.json(),wait=rows.filter(x=>!x.cand).length,people=v.people.map(p=>[p.id,p.name,p.art]);
+ [...new Set(rows.map(x=>x.cand).filter(c=>c&&c[0]==="+"))].forEach(c=>{if(!people.some(p=>same(p[1],c.slice(1))))people.push([c,c.slice(1),null])});
+ const find=c=>people.find(p=>p[0]===c)||people.find(p=>c&&c[0]==="+"&&same(p[1],c.slice(1)));
+ $("nm").textContent=wait?(wait===1?"1 vote is":wait+" votes are")+" waiting for you. Check who it's for, then count it.":rows.length?"All caught up, nothing waiting.":"No nominations yet. They'll land right here.";nl.replaceChildren();
+ const api=(b,x)=>put("/api/nominate",b,x,"nm",noms);
+ rows.forEach(x=>{const hit=x.cand?find(x.cand):people.find(p=>x.who.toLowerCase().includes(p[1].toLowerCase())||(x.who.trim().length>2&&p[1].toLowerCase().includes(x.who.trim().toLowerCase())));
+  const d=el("article",null,"nom"),w=el("div",null,"who"),t=el("div");t.append(el("b",x.who),el("small","From "+x.me+", "+day(x.at)+(x.l==="en"?"":", in "+(LN[x.l]||x.l))));w.append(face(hit&&hit[2]),t);d.append(w);const y=el("p",x.why);y.dir="auto";d.append(y);
+  const row=el("div",null,"row");let sure=0;const del=btn("Delete","",b=>{if(!sure){sure=1;b.textContent="Tap again to delete";setTimeout(()=>{sure=0;b.textContent="Delete"},4000);return}api({id:x.id,remove:true},b)});
+  if(x.cand){d.append(el("p","Counted for "+(hit?hit[1]:x.cand.slice(1)),"ok"));row.append(btn("Take back","",b=>api({id:x.id,cand:null},b)),del)}
+  else{const l=el("label","Who is this vote for?"),s=el("select"),n="+"+x.who.trim();people.forEach(p=>{const o=el("option",p[1]);o.value=p[0];s.append(o)});if(!people.some(p=>same(p[1],x.who))){const o=el("option","Someone new: "+x.who);o.value=n;s.append(o)}s.value=hit?hit[0]:n;l.append(s);d.append(l);row.append(btn("Count this vote","go",b=>api({id:x.id,cand:s.value},b)),del)}
+  d.append(row);nl.append(d)})}catch(e){if(boss)$("nm").textContent="Couldn't load the votes. Try again in a minute."}}
+async function misses(){try{const r=await fetch("/api/missed",{headers:hdr()});if(r.status===403){$("sub").textContent="This one is for R4s. Open the private link once and this phone will remember you.";return}
+ remember();$("miss").hidden=false;if(!boss){$("pic").src="media/art/wolf.jpg";$("hi").textContent="The R4 lab desk";$("sub").textContent="See what our mutants are stuck on"}
+ if(!r.ok)throw 0;const d=await r.json(),ml=$("ml");ml.replaceChildren();ml.hidden=!d.rows.length;
+ $("m").textContent=!d.ready?"The counter isn't switched on yet.":d.rows.length?"Searches with no answer in the guide, most common first."+(boss?" Tap Done once it's sorted.":" Know the answer? Tell Blairxx."):"Nothing missing right now. Good work, lab!";
+ d.rows.forEach(x=>{const li=el("li"),n=el("i",x.n+"\u00d7"),s=el("span",x.q);s.dir="auto";s.append(el("small",(LN[x.l]||x.l)+", last on "+day(x.last)));li.append(n,s);if(boss){const b=btn("Done","",b=>put("/api/missed",{q:x.q,l:x.l},b,"m",misses));b.setAttribute("aria-label","Done with "+x.q);li.append(b)}ml.append(li)})}catch(e){$("miss").hidden=false;$("m").textContent="Couldn't load the searches. Try again in a minute."}}
+noms().then(misses);
+</script></body></html>

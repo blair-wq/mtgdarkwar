@@ -20,15 +20,16 @@ li{display:flex;align-items:center;gap:12px;padding:11px 0;overflow-wrap:anywher
 .home{display:inline-flex;align-items:center;min-height:44px;margin-top:30px;padding:8px 14px;border-radius:6px;border:2px solid #a9622c;background:url(media/rust.jpg) 0 0/300px;color:var(--ink);font:400 16px var(--sign);text-decoration:none}
 </style></head>
 <body><img class="top" src="media/header-crew6.jpg" alt="The MtG Mutagen ZooLab mutant crew"><main>
-<div class="plate"><span class="face"><img id="pic" src="media/art/tarsier.jpg" alt=""></span><div><h1 id="hi">The ZooLab desk</h1><p id="sub">Checking your lab pass...</p></div></div>
+<div class="plate"><span class="face"><img id="pic" src="media/art/tarsier.jpg" alt=""></span><div><h1 id="hi">The ZooLab desk</h1><p id="sub">Opening the lab...</p></div></div>
 <section id="votes" hidden><h2>Votes to count</h2><p class="say" id="nm" role="status"></p><div id="nl"></div></section>
 <section id="miss" hidden><h2>What people couldn't find</h2><p class="say" id="m" role="status"></p><ul id="ml" hidden></ul></section>
 <a class="home" href="/">Back to the guide</a></main>
 <script>
-// The private link unlocks this phone once. After that plain /search works, and the pass is taken out of the address bar.
+// The list is open to anyone with the address. Blair's private link also unlocks the votes, once per phone,
+// and the pass is taken out of the address bar.
 const HASH=location.hash.slice(1);let kept="";try{kept=localStorage.getItem("lab-pass")||""}catch(e){}
 const KEY=HASH||kept;
-function remember(){if(!HASH)return;try{if(boss||!kept)localStorage.setItem("lab-pass",HASH);if(localStorage.getItem("lab-pass"))history.replaceState(null,"",location.pathname)}catch(e){}}
+function remember(){if(!HASH)return;try{if(boss)localStorage.setItem("lab-pass",HASH)}catch(e){return}history.replaceState(null,"",location.pathname)}
 const $=i=>document.getElementById(i);let boss=false;
 const el=(t,txt,c)=>{const e=document.createElement(t);if(txt!=null)e.textContent=txt;if(c)e.className=c;return e};
 const btn=(t,c,fn)=>{const b=el("button",t,c);b.type="button";b.onclick=()=>fn(b);return b};
@@ -53,10 +54,10 @@ async function noms(){try{
   if(x.cand){d.append(el("p","Counted for "+(hit?hit[1]:x.cand.slice(1)),"ok"));row.append(btn("Take back","",b=>api({id:x.id,cand:null},b)),del)}
   else{const l=el("label","Who is this vote for?"),s=el("select"),n="+"+x.who.trim();people.forEach(p=>{const o=el("option",p[1]);o.value=p[0];s.append(o)});if(!people.some(p=>same(p[1],x.who))){const o=el("option","Someone new: "+x.who);o.value=n;s.append(o)}s.value=hit?hit[0]:n;l.append(s);d.append(l);row.append(btn("Count this vote","go",b=>api({id:x.id,cand:s.value},b)),del)}
   d.append(row);nl.append(d)})}catch(e){if(boss)$("nm").textContent="Couldn't load the votes. Try again in a minute."}}
-async function misses(){try{const r=await fetch("/api/missed",{headers:hdr()});if(r.status===403){$("sub").textContent="This one is for R4s. Open the private link once and this phone will remember you.";return}
+async function misses(){try{const r=await fetch("/api/missed");
  remember();$("miss").hidden=false;if(!boss){$("pic").src="media/art/wolf.jpg";$("hi").textContent="The R4 lab desk";$("sub").textContent="See what our mutants are stuck on"}
  if(!r.ok)throw 0;const d=await r.json(),ml=$("ml");ml.replaceChildren();ml.hidden=!d.rows.length;
- $("m").textContent=!d.ready?"The counter isn't switched on yet.":d.rows.length?"Searches with no answer, and questions people sent in. Most common first."+(boss?" Tap Done once it's sorted.":" Know the answer? Tell Blairxx."):"Nothing missing right now. Good work, lab!";
+ $("m").textContent=!d.ready?"The counter isn't switched on yet.":d.rows.length?"Searches with no answer, and questions people sent in. Most common first."+(boss?" Tap Done once it's sorted.":""):"Nothing missing right now. Good work, lab!";
  d.rows.forEach(x=>{const li=el("li"),n=el("i",x.n+"\u00d7"),s=el("span",x.q[0].toUpperCase()+x.q.slice(1));s.dir="auto";s.append(el("small",(LN[x.l]||x.l)+", last on "+day(x.last)));li.append(n,s);if(boss){const b=btn("Done","",b=>put("/api/missed",{q:x.q,l:x.l},b,"m",misses));b.setAttribute("aria-label","Done with "+x.q);li.append(b)}ml.append(li)})}catch(e){$("miss").hidden=false;$("m").textContent="Couldn't load the searches. Try again in a minute."}}
 noms().then(misses);
 </script></body></html>

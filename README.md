@@ -16,4 +16,4 @@ Both live in `home.json`.
 - `vote`: the running vote. `round` is its date, `people` are the names already in, with starting votes and a reason per language. Votes Blair approves on her private page are added on top. Start a new `round` date each week.
 
 ## Searches that found nothing
-`functions/api/missed.js` counts them in a Cloudflare D1 database bound to the Pages project as `DB`. `search.html` (mtgdarkwar.com/search) shows them to anyone with the private link.
+`functions/api/missed.js` counts them in a Cloudflare D1 database bound to the Pages project as `DB`. `search.html` (mtgdarkwar.com/search) shows them to anyone with the address. Votes on that page need Blair's private link.

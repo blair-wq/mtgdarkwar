@@ -8,6 +8,9 @@ A fan-made guide, not affiliated with the makers of Dark War Survival.
 ## Weekly reports
 Save each one as `reports/YYYY-MM-DD.json` (same shape as the existing file, one entry per language), then add its date at the front of `REPORTS` in `index.html`. The first date is "this week's report"; the rest appear under Previous reports.
 
+## Monthly Wrapped
+One file a month in `wrapped/YYYY-MM.json` (numbers, names and text per language). Add the month at the front of `WRAPS` in `index.html`. Its banner sits at the top of the newest weekly report until the 8th of the next month, then only under Previous reports. Direct link: `/#wrapped-YYYY-MM`.
+
 ## Coming up and Mutant of the Week
 Both live in `home.json`.
 - `events`: `{"t":13,"at":"2027-01-02T12:00","mins":60,"round":1}`. `t` is the topic number (13 Frankenstein, 14 Capital Clash, 15 Territory and Armoury, 17 Black Gold, 18 Muta Beasts). `at` is server time (server midnight is 02:00 UTC). `round` is optional. Past events drop off by themselves, and the card hides when there are none.

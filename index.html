@@ -698,7 +698,7 @@ function evCard(){const s=document.createElement("section");s.className="evs";
  draw();clearInterval(evT);evT=setInterval(()=>{if(s.isConnected)draw();else clearInterval(evT)},3e4);return s}
 let TALLY={};
 const safe=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
-const mface=(art,name)=>art?face(art):`<span class="face quest">${safe([...name][0]||"?")}</span>`;
+const mface=art=>face(art||"spider"); // the MtG spider stands in for anyone without a picture
 function motwCard(){const s=document.createElement("section"),H=HOMEDATA||{},m=H.mutant,v=H.vote;s.className="today motw";
  s.innerHTML=`<p class="tk"><span>${T("mk")}</span></p>`+(m?`<div class="mrow win">${mface(m.art,m.name)}<div><h2><bdi>${safe(m.name)}</bdi></h2><p dir="auto">${safe(m.why[LC]||m.why.en)}</p></div></div>`:`<h2>${T(v?"vh":"mt")}</h2>`);
  if(!v){s.insertAdjacentHTML("beforeend",`<p>${T("mb")}</p>`);return s}

@@ -336,6 +336,34 @@
      "zh": "成功达到工业等级1！这需要大量的努力，整个实验室都在为此欢呼。",
      "zh-TW": "成功達到工業等級1！這需要大量的努力，整個實驗室都在為此歡呼。"
     }
+   },
+   {
+    "id": "bonita",
+    "name": "Bonita",
+    "art": "mermaid",
+    "votes": 1,
+    "why": {
+     "en": "Always so sweet and encouraging to everyone. Her big heart doesn't go unnoticed!",
+     "es": "Siempre es muy dulce y anima a todo el mundo. ¡Su gran corazón no pasa desapercibido!",
+     "pt": "Sempre tão doce e encorajadora com todo mundo. Seu grande coração não passa despercebido!",
+     "fr": "Toujours adorable et encourageante avec tout le monde. Son grand cœur ne passe pas inaperçu !",
+     "de": "Immer so lieb und ermutigend zu allen. Ihr großes Herz bleibt nicht unbemerkt!",
+     "nl": "Altijd zo lief en bemoedigend voor iedereen. Haar grote hart blijft niet onopgemerkt!",
+     "it": "Sempre dolcissima e incoraggiante con tutti. Il suo grande cuore non passa inosservato!",
+     "pl": "Zawsze taka kochana i wspierająca dla wszystkich. Jej wielkie serce nie umyka naszej uwadze!",
+     "hu": "Mindig olyan kedves és bátorító mindenkivel. A nagy szíve nem marad észrevétlen!",
+     "ru": "Всегда такая милая и всех подбадривает. Её большое сердце не остаётся незамеченным!",
+     "tr": "Herkese karşı her zaman çok tatlı ve cesaret verici. Kocaman kalbi gözden kaçmıyor!",
+     "ar": "لطيفة ومشجعة دائماً مع الجميع. قلبها الكبير لا يمر دون أن نلاحظه!",
+     "vi": "Luôn ngọt ngào và động viên mọi người. Trái tim nhân hậu của cô ấy ai cũng thấy!",
+     "id": "Selalu manis dan menyemangati semua orang. Hatinya yang besar tidak luput dari perhatian!",
+     "sw": "Daima ni mpole na huwatia moyo wote. Moyo wake mkubwa hauendi bila kuonekana!",
+     "th": "น่ารักและให้กำลังใจทุกคนเสมอ หัวใจที่ยิ่งใหญ่ของเธอพวกเรามองเห็นนะ!",
+     "ja": "いつもみんなに優しく、励ましてくれます。その大きな心、ちゃんと伝わっています！",
+     "ko": "언제나 모두에게 다정하고 힘이 되어 줘요. 그 넓은 마음, 우리 모두 알고 있어요!",
+     "zh": "总是对每个人都那么贴心，不断鼓励大家。她的善良大家都看在眼里！",
+     "zh-TW": "總是對每個人都那麼貼心，不斷鼓勵大家。她的善良大家都看在眼裡！"
+    }
    }
   ]
  }

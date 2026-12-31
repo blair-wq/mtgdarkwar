@@ -720,7 +720,7 @@ function motwCard(){const s=document.createElement("section"),H=HOMEDATA||{},m=H
  s.innerHTML=`<p class="tk"><span>${T("mk")}</span></p>`+(m?`<div class="mrow win">${mface(m.art,m.name)}<div><h2><bdi>${safe(m.name)}</bdi></h2><p dir="auto">${safe([m.why[LC]||m.why.en].flat().join(" "))}</p></div></div>`:`<h2>${T(v?"vh":"mt")}</h2>`);
  if(!v){s.insertAdjacentHTML("beforeend",`<p>${T("mb")}</p>`);return s}
  voteList(v).forEach(p=>s.insertAdjacentHTML("beforeend",`<div class="mrow">${mface(p.art,p.name)}<div><h3><bdi>${safe(p.name)}</bdi><b class="cd">${T("vn",{n:p.votes})}</b></h3>${[...(p.why?[p.why[LC]||p.why.en].flat():[]),...p.more].map(t=>`<p dir="auto">${safe(t)}</p>`).join("")}</div></div>`));
- const key="mtg-nom-"+v.round;let sent=false;try{sent=!!localStorage.getItem(key)}catch(e){}
+ const key="mtg-nom-"+v.round;let sent=false;if(new URLSearchParams(location.search).has("again")){try{localStorage.removeItem(key)}catch(e){}history.replaceState(history.state,"","/#vote")}try{sent=!!localStorage.getItem(key)}catch(e){}
  const end=(t,big)=>{const p=document.createElement("p");p.className="nend"+(big?" big":"");p.setAttribute("role","status");p.textContent=(big?"\u2705 ":"")+t;return p};
  if(sent){if(justVoted)s.querySelector("h2").after(end(T("vo"),true));else s.appendChild(end(T("vd")));return s}
  const b=document.createElement("button");b.type="button";b.className="act nbtn";b.textContent=T("vb");s.appendChild(b);

@@ -12,6 +12,7 @@ const table = async db => {
 };
 const clean = (v, max) => typeof v === "string" ? v.replace(/[\u0000-\u001f\u007f]+/g, " ").trim().slice(0, max) : "";
 
+const again = db => db.prepare("CREATE TABLE IF NOT EXISTS reopened (round TEXT, me TEXT, PRIMARY KEY (round, me))").run();
 const plain = x => x.trim().toLowerCase();
 // Works out who a vote is for: someone already in the vote, or null for a new name.
 async function whoFor(ctx, round, who) {
@@ -49,9 +50,18 @@ export async function onRequestPost(ctx) {
   if (results[0].n >= 300) return none(429);
   // one vote each: the same player name can't vote twice in a round
   const had = await env.DB.prepare("SELECT 1 FROM noms WHERE round = ?1 AND LOWER(me) = LOWER(?2) LIMIT 1").bind(b.round, me).all();
-  if (had.results.length) return none(409);
+  // unless Blair let them vote again: then the new vote replaces the old one
+  if (had.results.length) {
+    await again(env.DB);
+    if (!(await env.DB.prepare("SELECT 1 FROM reopened WHERE round = ?1 AND me = LOWER(?2)").bind(b.round, me).all()).results.length) return none(409);
+  }
   const to = await whoFor(ctx, b.round, who);
   if (to.closed) return none(400);
+  if (had.results.length) await env.DB.batch([
+    env.DB.prepare("DELETE FROM noms_tr WHERE id IN (SELECT id FROM noms WHERE round = ?1 AND LOWER(me) = LOWER(?2))").bind(b.round, me),
+    env.DB.prepare("DELETE FROM noms WHERE round = ?1 AND LOWER(me) = LOWER(?2)").bind(b.round, me),
+    env.DB.prepare("DELETE FROM reopened WHERE round = ?1 AND me = LOWER(?2)").bind(b.round, me),
+  ]);
   const cand = to.cand || null;
   const done = await env.DB.prepare("INSERT INTO noms (round, who, why, me, l, at, cand) VALUES (?1, ?2, ?3, ?4, ?5, datetime('now'), ?6)").bind(b.round, who, why, me, b.l, cand).run();
   const id = done.meta.last_row_id;
@@ -67,7 +77,8 @@ export async function onRequestGet({ request, env }) {
   if (u.searchParams.has("all")) {
     if (!(await isBlair(request))) return none(403);
     await table(env.DB);
-    const { results } = await env.DB.prepare("SELECT n.*, t.show, t.tr FROM noms n LEFT JOIN noms_tr t ON t.id = n.id WHERE n.round = ?1 ORDER BY n.cand IS NOT NULL, n.id DESC LIMIT 400").bind(round).all();
+    await again(env.DB);
+    const { results } = await env.DB.prepare("SELECT n.*, t.show, t.tr, r.me IS NOT NULL AS open FROM noms n LEFT JOIN noms_tr t ON t.id = n.id LEFT JOIN reopened r ON r.round = n.round AND r.me = LOWER(n.me) WHERE n.round = ?1 ORDER BY n.cand IS NOT NULL, n.id DESC LIMIT 400").bind(round).all();
     return Response.json(results, { headers: { "cache-control": "no-store" } });
   }
   await table(env.DB);
@@ -88,7 +99,10 @@ export async function onRequestPut(ctx) {
   try { b = await request.json(); } catch { return none(400); }
   if (!Number.isInteger(b?.id)) return none(400);
   await table(env.DB);
-  if (b.remove === true) {
+  if (b.reopen === true) {
+    await again(env.DB);
+    await env.DB.prepare("INSERT OR IGNORE INTO reopened SELECT round, LOWER(me) FROM noms WHERE id = ?1").bind(b.id).run();
+  } else if (b.remove === true) {
     await env.DB.prepare("DELETE FROM noms WHERE id = ?1").bind(b.id).run();
     await env.DB.prepare("DELETE FROM noms_tr WHERE id = ?1").bind(b.id).run();
   } else if (typeof b.show === "boolean") await env.DB.prepare("UPDATE noms_tr SET show = ?2 WHERE id = ?1").bind(b.id, b.show ? 1 : 0).run().then(() => b.show && ctx.waitUntil(translate(env, b.id)));

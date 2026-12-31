@@ -683,7 +683,7 @@ const repDate=id=>{const d=new Date(id+"T12:00:00Z"),o={day:"numeric",month:"lon
 const bare=()=>history.replaceState(null,"",location.pathname+location.search);
 function openRep(id,quiet){rep=id;topic=-1;qEl.value="";[...chips.children].forEach((c,j)=>c.setAttribute("aria-pressed",j===0?"true":"false"));const h="#report-"+id;if(!quiet&&location.hash!==h)history.pushState(null,"",h);render();scrollTo({top:0})}
 function repBtn(label,fn){const b=document.createElement("button");b.type="button";b.className="back";b.textContent=label;b.onclick=fn;return b}
-function repCard(){const b=bigBtn("fox",T("rb"),repDate(REPORTS[0]),()=>openRep(REPORTS[0]));b.classList.add("rcard");return b}
+function repCard(){const b=bigBtn("fox-wide",T("rb"),repDate(REPORTS[0]),()=>openRep(REPORTS[0]));b.classList.add("rcard");return b}
 function repText(t,names){const esc=x=>x.replace(/&/g,"&amp;").replace(/</g,"&lt;"),bdi=x=>"<bdi>"+esc(x)+"</bdi>";
  return esc(t).replace("0908 x MtG",'<bdi dir="ltr">0908 x MtG</bdi>').replace(/\n/g,"<br>").replace(/\{(\w+)\}/g,(m,k)=>{if(/^\d+$/.test(k)){try{return (+k).toLocaleString(loc()+"-u-nu-latn")}catch(e){return k}}const a=names[k]||[];try{return new Intl.ListFormat(loc()).formatToParts(a).map(p=>p.type==="element"?bdi(p.value):p.value).join("")}catch(e){return a.map(bdi).join(", ")}})}
 function renderRep(){count.textContent="";const bar=document.createElement("div");bar.className="rbar";const ar=LC==="ar"?"\u2192 ":"\u2190 ";list.appendChild(bar);

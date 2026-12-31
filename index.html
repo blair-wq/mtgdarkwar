@@ -722,7 +722,7 @@ function motwCard(){const s=document.createElement("section"),H=HOMEDATA||{},m=H
 function motwHome(){const w=document.createElement("div"),H=HOMEDATA||{},m=H.mutant,v=H.vote;w.className="mhome";
  if(m||!v){const b=bigBtn((m&&m.art)||"spider2",m?`<bdi>${safe(m.name)}</bdi>`:T("mk"),T(m?"mk":"mt"),()=>openRep("vote"));b.classList.add("mbtn");w.appendChild(b)}
  if(v){const s=document.createElement("section");s.className="today vrow";let sent=false;try{sent=!!localStorage.getItem("mtg-nom-"+v.round)}catch(e){}
-  s.innerHTML=`<p class="tk"><span>${T("mk")}</span></p><h2>${T("vh")}</h2><button type="button" class="vfaces">${voteList(v).map(p=>`<span class="vf">${mface(p.art)}<b><bdi>${safe(p.name)}</bdi></b> <small>${T("vn",{n:p.votes})}</small></span>`).join(" ")}</button>`;
+  s.innerHTML=`<p class="tk"><span>${T("mk")}</span></p><h2>${T("vh")}</h2><button type="button" class="vfaces">${voteList(v).map(p=>`<span class="vf">${mface(p.art)}<b><bdi>${safe(p.name).replace(/([a-z])([A-Z])/g,"$1<wbr>$2")}</bdi></b> <small>${T("vn",{n:p.votes})}</small></span>`).join(" ")}</button>`;
   s.onclick=()=>openRep("vote"); // anywhere on the box; the pictures are a real button for keyboards
   if(!sent){const b=document.createElement("button");b.type="button";b.className="act";b.textContent=T("vb");b.onclick=ev=>{ev.stopPropagation();openRep("vote");const n=list.querySelector(".nbtn");if(n)n.click()};s.appendChild(b)}w.appendChild(s)}
  return w}

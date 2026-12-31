@@ -115,7 +115,10 @@ null
 "q": [
 "My CP jumped a ton thanks to him!",
 "Always so sweet and encouraging to everyone. Her big heart doesn't go unnoticed!"
-]
+],
+"g1": "How many kills did we take this month?",
+"g2": "Spot on!",
+"g3": "Even more than that!"
 },
 "es": {
 "t": "Resumen de diciembre",
@@ -152,7 +155,10 @@ null
 "q": [
 "¡Gracias a él, mi CP subió un montón!",
 "Siempre es muy dulce y anima a todo el mundo. ¡Su gran corazón no pasa desapercibido!"
-]
+],
+"g1": "¿Cuántas bajas logramos este mes?",
+"g2": "¡Exacto!",
+"g3": "¡Todavía más!"
 },
 "pt": {
 "t": "Retrospectiva de dezembro",
@@ -189,7 +195,10 @@ null
 "q": [
 "Graças a ele, meu CP disparou!",
 "Sempre tão doce e encorajadora com todo mundo. Seu grande coração não passa despercebido!"
-]
+],
+"g1": "Quantos abates fizemos neste mês?",
+"g2": "Na mosca!",
+"g3": "Foi ainda mais!"
 },
 "fr": {
 "t": "Le récap de décembre",
@@ -226,7 +235,10 @@ null
 "q": [
 "Grâce à lui, mon CP a bondi !",
 "Toujours adorable et encourageante avec tout le monde. Son grand cœur ne passe pas inaperçu !"
-]
+],
+"g1": "Combien de kills a-t-on fait ce mois-ci ?",
+"g2": "En plein dans le mille !",
+"g3": "Encore plus que ça !"
 },
 "de": {
 "t": "Dezember-Rückblick",
@@ -263,7 +275,10 @@ null
 "q": [
 "Dank ihm ist meine CP richtig in die Höhe geschossen!",
 "Immer so lieb und ermutigend zu allen. Ihr großes Herz bleibt nicht unbemerkt!"
-]
+],
+"g1": "Wie viele Kills haben wir diesen Monat geschafft?",
+"g2": "Volltreffer!",
+"g3": "Sogar noch mehr!"
 },
 "nl": {
 "t": "December in beeld",
@@ -300,7 +315,10 @@ null
 "q": [
 "Dankzij hem schoot mijn CP omhoog!",
 "Altijd zo lief en bemoedigend voor iedereen. Haar grote hart blijft niet onopgemerkt!"
-]
+],
+"g1": "Hoeveel kills haalden we deze maand?",
+"g2": "Precies goed!",
+"g3": "Nog meer dan dat!"
 },
 "it": {
 "t": "Il meglio di dicembre",
@@ -337,7 +355,10 @@ null
 "q": [
 "Grazie a lui, il mio CP è schizzato in alto!",
 "Sempre dolcissima e incoraggiante con tutti. Il suo grande cuore non passa inosservato!"
-]
+],
+"g1": "Quante uccisioni abbiamo fatto questo mese?",
+"g2": "Esatto!",
+"g3": "Ancora di più!"
 },
 "pl": {
 "t": "Podsumowanie grudnia",
@@ -374,7 +395,10 @@ null
 "q": [
 "Dzięki niemu moje CP mocno podskoczyło!",
 "Zawsze taka kochana i wspierająca dla wszystkich. Jej wielkie serce nie umyka naszej uwadze!"
-]
+],
+"g1": "Ile zabójstw zdobyliśmy w tym miesiącu?",
+"g2": "W punkt!",
+"g3": "Jeszcze więcej!"
 },
 "hu": {
 "t": "Decemberi összefoglaló",
@@ -411,7 +435,10 @@ null
 "q": [
 "Neki köszönhetően hatalmasat ugrott a CP-m!",
 "Mindig olyan kedves és bátorító mindenkivel. A nagy szíve nem marad észrevétlen!"
-]
+],
+"g1": "Hány ölést hoztunk össze ebben a hónapban?",
+"g2": "Telitalálat!",
+"g3": "Még annál is többet!"
 },
 "ru": {
 "t": "Итоги декабря",
@@ -448,7 +475,10 @@ null
 "q": [
 "Благодаря ему мой CP сильно подскочил!",
 "Всегда такая милая и всех подбадривает. Её большое сердце не остаётся незамеченным!"
-]
+],
+"g1": "Сколько убийств мы сделали за месяц?",
+"g2": "В точку!",
+"g3": "Даже больше!"
 },
 "tr": {
 "t": "Aralık Özeti",
@@ -485,7 +515,10 @@ null
 "q": [
 "Onun sayesinde CP'm resmen fırladı!",
 "Herkese karşı her zaman çok tatlı ve cesaret verici. Kocaman kalbi gözden kaçmıyor!"
-]
+],
+"g1": "Bu ay kaç öldürme yaptık?",
+"g2": "Tam isabet!",
+"g3": "Ondan da fazla!"
 },
 "ar": {
 "t": "حصاد ديسمبر",
@@ -522,7 +555,10 @@ null
 "q": [
 "بفضله قفزت قوة CP لدي كثيراً!",
 "لطيفة ومشجعة دائماً مع الجميع. قلبها الكبير لا يمر دون أن نلاحظه!"
-]
+],
+"g1": "كم قتلة حققنا هذا الشهر؟",
+"g2": "إجابة صحيحة!",
+"g3": "بل أكثر من ذلك!"
 },
 "vi": {
 "t": "Tổng Kết Tháng 12",
@@ -559,7 +595,10 @@ null
 "q": [
 "Nhờ anh ấy, CP của tôi đã tăng vọt!",
 "Luôn ngọt ngào và động viên mọi người. Trái tim nhân hậu của cô ấy ai cũng thấy!"
-]
+],
+"g1": "Tháng này chúng ta hạ gục bao nhiêu mạng?",
+"g2": "Chính xác!",
+"g3": "Còn nhiều hơn thế!"
 },
 "id": {
 "t": "Kilas Balik Desember",
@@ -596,7 +635,10 @@ null
 "q": [
 "Berkat dia, CP-ku langsung melonjak!",
 "Selalu manis dan menyemangati semua orang. Hatinya yang besar tidak luput dari perhatian!"
-]
+],
+"g1": "Berapa kill yang kita raih bulan ini?",
+"g2": "Tepat sekali!",
+"g3": "Lebih banyak lagi!"
 },
 "sw": {
 "t": "Muhtasari wa Desemba",
@@ -633,7 +675,10 @@ null
 "q": [
 "Kwa msaada wake, CP yangu iliruka sana!",
 "Daima ni mpole na huwatia moyo wote. Moyo wake mkubwa hauendi bila kuonekana!"
-]
+],
+"g1": "Tulipata mauaji mangapi mwezi huu?",
+"g2": "Sahihi kabisa!",
+"g3": "Zaidi ya hapo!"
 },
 "th": {
 "t": "สรุปเดือนธันวาคม",
@@ -670,7 +715,10 @@ null
 "q": [
 "เพราะเขา CP ของฉันพุ่งขึ้นเยอะมาก!",
 "น่ารักและให้กำลังใจทุกคนเสมอ หัวใจที่ยิ่งใหญ่ของเธอพวกเรามองเห็นนะ!"
-]
+],
+"g1": "เดือนนี้พวกเราทำได้กี่คิล?",
+"g2": "ถูกเป๊ะ!",
+"g3": "มากกว่านั้นอีก!"
 },
 "ja": {
 "t": "12月のまとめ",
@@ -707,7 +755,10 @@ null
 "q": [
 "彼のおかげでCPが一気に上がりました！",
 "いつもみんなに優しく、励ましてくれます。その大きな心、ちゃんと伝わっています！"
-]
+],
+"g1": "今月の撃破数はいくつ？",
+"g2": "大正解！",
+"g3": "もっと多いよ！"
 },
 "ko": {
 "t": "12월 결산",
@@ -744,7 +795,10 @@ null
 "q": [
 "덕분에 제 CP가 엄청나게 올랐어요!",
 "언제나 모두에게 다정하고 힘이 되어 줘요. 그 넓은 마음, 우리 모두 알고 있어요!"
-]
+],
+"g1": "이번 달 우리는 몇 명을 처치했을까요?",
+"g2": "정답!",
+"g3": "그보다 더 많아요!"
 },
 "zh": {
 "t": "12月回顾",
@@ -781,7 +835,10 @@ null
 "q": [
 "多亏了他，我的CP涨了一大截！",
 "总是对每个人都那么贴心，不断鼓励大家。她的善良大家都看在眼里！"
-]
+],
+"g1": "我们这个月击杀了多少？",
+"g2": "答对了！",
+"g3": "比这还要多！"
 },
 "zh-TW": {
 "t": "12月回顧",
@@ -818,7 +875,15 @@ null
 "q": [
 "多虧了他，我的CP漲了一大截！",
 "總是對每個人都那麼貼心，不斷鼓勵大家。她的善良大家都看在眼裡！"
-]
+],
+"g1": "我們這個月擊殺了多少？",
+"g2": "答對了！",
+"g3": "比這還要多！"
 }
-}
+},
+"guess": [
+1500000,
+3200000
+],
+"was": 8070000000
 }

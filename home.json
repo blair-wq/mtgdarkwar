@@ -104,6 +104,34 @@
      "zh": "她上周在对决中表现惊人，积分是第二名的两倍。",
      "zh-TW": "她上週在對決中表現驚人，積分是第二名的兩倍。"
     }
+   },
+   {
+    "id": "jerz",
+    "name": "Dirty Jerz",
+    "art": "g-capital",
+    "votes": 0,
+    "why": {
+     "en": "He's smoothly taken over as R5 and restored (some) order to the chaos!",
+     "es": "Ha tomado el relevo como R5 sin problemas y ha puesto (algo de) orden en el caos.",
+     "pt": "Ele assumiu como R5 com tranquilidade e trouxe (alguma) ordem ao caos!",
+     "fr": "Il a pris le relais comme R5 en douceur et remis (un peu) d'ordre dans le chaos !",
+     "de": "Er hat R5 reibungslos übernommen und (etwas) Ordnung ins Chaos gebracht!",
+     "nl": "Hij heeft het R5-schap soepel overgenomen en (een beetje) orde in de chaos gebracht!",
+     "it": "È subentrato come R5 senza intoppi e ha riportato (un po' di) ordine nel caos!",
+     "pl": "Gładko przejął rolę R5 i zaprowadził (jako taki) porządek w tym chaosie!",
+     "hu": "Simán átvette az R5 szerepét, és (némi) rendet teremtett a káoszban!",
+     "ru": "Он спокойно принял роль R5 и навёл (хоть какой-то) порядок в этом хаосе!",
+     "tr": "R5 görevini sorunsuzca devraldı ve kaosa (biraz) düzen getirdi!",
+     "ar": "تولى منصب R5 بسلاسة وأعاد (بعض) النظام إلى الفوضى!",
+     "vi": "Anh ấy tiếp quản vai trò R5 thật êm và lập lại (một chút) trật tự giữa hỗn loạn!",
+     "id": "Dia mengambil alih posisi R5 dengan mulus dan memulihkan (sedikit) ketertiban di tengah kekacauan!",
+     "sw": "Amechukua nafasi ya R5 bila shida na kurejesha utaratibu (kiasi) katika vurugu!",
+     "th": "เขารับช่วงเป็น R5 ได้อย่างราบรื่น และทำให้ความวุ่นวายกลับมาเป็นระเบียบ (นิดหน่อย)!",
+     "ja": "スムーズにR5を引き継ぎ、カオスに（多少の）秩序を取り戻してくれました！",
+     "ko": "R5를 매끄럽게 이어받아 혼란 속에 (어느 정도) 질서를 되찾아 줬어요!",
+     "zh": "他顺利接任R5，让混乱恢复了（一点）秩序！",
+     "zh-TW": "他順利接任R5，讓混亂恢復了（一點）秩序！"
+    }
    }
   ]
  }

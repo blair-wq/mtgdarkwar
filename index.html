@@ -698,12 +698,12 @@ function evCard(){const s=document.createElement("section");s.className="evs";
  draw();clearInterval(evT);evT=setInterval(()=>{if(s.isConnected)draw();else clearInterval(evT)},3e4);return s}
 let TALLY={};
 const safe=x=>String(x).replace(/&/g,"&amp;").replace(/</g,"&lt;").replace(/"/g,"&quot;");
-const mface=art=>face(art||"spider"); // the MtG spider stands in for anyone without a picture
+const mface=art=>face(art||"spider2"); // the MtG spider stands in for anyone without a picture
 function motwCard(){const s=document.createElement("section"),H=HOMEDATA||{},m=H.mutant,v=H.vote;s.className="today motw";
  s.innerHTML=`<p class="tk"><span>${T("mk")}</span></p>`+(m?`<div class="mrow win">${mface(m.art,m.name)}<div><h2><bdi>${safe(m.name)}</bdi></h2><p dir="auto">${safe(m.why[LC]||m.why.en)}</p></div></div>`:`<h2>${T(v?"vh":"mt")}</h2>`);
  if(!v){s.insertAdjacentHTML("beforeend",`<p>${T("mb")}</p>`);return s}
- const all=v.people.map(p=>({...p,votes:p.votes+(TALLY[p.id]||0)}));Object.keys(TALLY).filter(k=>k[0]==="+").forEach(k=>all.push({name:k.slice(1),votes:TALLY[k]}));
- all.sort((a,b)=>b.votes-a.votes).forEach(p=>s.insertAdjacentHTML("beforeend",`<div class="mrow">${mface(p.art,p.name)}<div><h3><bdi>${safe(p.name)}</bdi><b class="cd">${T("vn",{n:p.votes})}</b></h3>${p.why?`<p dir="auto">${safe(p.why[LC]||p.why.en)}</p>`:""}</div></div>`));
+ const all=v.people.map(p=>({...p,votes:p.votes+(TALLY[p.id]||0)}));Object.keys(TALLY).filter(k=>k[0]==="+").forEach(k=>{const n=k.slice(1),p=all.find(x=>x.name.toLowerCase()===n.toLowerCase());if(p)p.votes+=TALLY[k];else all.push({name:n,votes:TALLY[k]})});
+ all.filter(p=>p.votes>0).sort((a,b)=>b.votes-a.votes).forEach(p=>s.insertAdjacentHTML("beforeend",`<div class="mrow">${mface(p.art,p.name)}<div><h3><bdi>${safe(p.name)}</bdi><b class="cd">${T("vn",{n:p.votes})}</b></h3>${p.why?`<p dir="auto">${safe(p.why[LC]||p.why.en)}</p>`:""}</div></div>`));
  const key="mtg-nom-"+v.round;let sent=false;try{sent=!!localStorage.getItem(key)}catch(e){}
  const end=t=>{const p=document.createElement("p");p.className="nend";p.setAttribute("role","status");p.textContent=t;return p};
  if(sent){s.appendChild(end(T("vd")));return s}

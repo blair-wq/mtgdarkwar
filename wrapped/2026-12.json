@@ -34,39 +34,48 @@
 "loved": [
 [
 "Emme",
-"emme"
+"emme",
+3
 ],
 [
 "Jonny",
-"wolf"
+"wolf",
+3
 ],
 [
 "Tea",
-null
-],
-[
-"Dirty Jerz",
-"g-capital"
+null,
+3
 ],
 [
 "Blairxx",
-"fox-wide"
+"fox-wide",
+3
+],
+[
+"Dirty Jerz",
+"g-capital",
+1
 ],
 [
 "Myst",
-"myst"
+"myst",
+1
 ],
 [
 "StrangerDanger1",
-"tarsier"
+"tarsier",
+1
 ],
 [
 "Bonita",
-"mermaid"
+"mermaid",
+1
 ],
 [
 "安格尼斯Angus",
-null
+null,
+1
 ]
 ],
 "quotes": [
@@ -885,5 +894,6 @@ null
 1500000,
 3200000
 ],
-"was": 8070000000
+"was": 8070000000,
+"round": "2026-12-31"
 }

@@ -9,7 +9,7 @@ A fan-made guide, not affiliated with the makers of Dark War Survival.
 Save each one as `reports/YYYY-MM-DD.json` (same shape as the existing file, one entry per language), then add its date at the front of `REPORTS` in `index.html`. The first date is "this week's report"; the rest appear under Previous reports.
 
 ## Monthly Wrapped
-One file a month in `wrapped/YYYY-MM.json` (numbers, names and text per language). Add the month at the front of `WRAPS` in `index.html`. Its banner sits at the top of the newest weekly report until the 8th of the next month, then only under Previous reports. Direct link: `/#wrapped-YYYY-MM`.
+One file a month in `wrapped/YYYY-MM.json` (numbers, names and text per language). Add the month at the front of `WRAPS` in `index.html`. Its banner sits at the top of the newest weekly report until the 8th of the next month, then only under Previous reports. Direct link: `/#wrapped-YYYY-MM`. The "Mutants you love" slide is live while `round` matches the running vote; before starting a new round, copy the final names, pictures and vote counts into `loved`.
 
 ## Coming up and Mutant of the Week
 Both live in `home.json`.

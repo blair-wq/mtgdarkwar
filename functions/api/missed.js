@@ -1,6 +1,6 @@
+import { isBlair } from "../_key.js";
 // Searches that found nothing. Stores the words, the language and a count. Nothing about the person.
 // Needs a D1 database bound to the Pages project as DB. Without it, this quietly does nothing.
-const KEY_HASH = "3ce29d554f83338b124edcc528b8673a97a7f70d5b658ab4d526c9367e26f744"; // fingerprint of Blair's private key, not the key itself
 const none = (status = 204) => new Response(null, { status });
 const table = db => db.prepare("CREATE TABLE IF NOT EXISTS missed (q TEXT, l TEXT, n INTEGER NOT NULL, last TEXT, PRIMARY KEY (q, l))").run();
 
@@ -20,9 +20,7 @@ export async function onRequestPost({ request, env }) {
 }
 
 export async function onRequestGet({ request, env }) {
-  const given = new TextEncoder().encode(request.headers.get("x-key") || "");
-  const hash = [...new Uint8Array(await crypto.subtle.digest("SHA-256", given))].map(x => x.toString(16).padStart(2, "0")).join("");
-  if (hash !== KEY_HASH) return none(403);
+  if (!(await isBlair(request))) return none(403);
   if (!env.DB) return Response.json({ ready: false, rows: [] });
   await table(env.DB);
   const { results } = await env.DB.prepare("SELECT q, l, n, last FROM missed ORDER BY n DESC, last DESC LIMIT 200").all();

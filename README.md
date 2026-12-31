@@ -13,5 +13,7 @@ Both live in `home.json`.
 - `events`: `{"t":13,"at":"2027-01-02T12:00","mins":60,"round":1}`. `t` is the topic number (13 Frankenstein, 14 Capital Clash, 15 Territory and Armoury, 17 Black Gold, 18 Muta Beasts). `at` is server time (server midnight is 02:00 UTC). `round` is optional. Past events drop off by themselves, and the card hides when there are none.
 - `mutant`: `{"name":"...","art":"fox","why":{"en":"...","de":"..."}}`. `art` is a picture in `media/art`. Use `null` before there is a winner.
 
+- `vote`: the running vote. `round` is its date, `people` are the names already in, with starting votes and a reason per language. Votes Blair approves on her private page are added on top. Start a new `round` date each week.
+
 ## Searches that found nothing
 `functions/api/missed.js` counts them in a Cloudflare D1 database bound to the Pages project as `DB`. `searches.html` shows them to anyone with the private link.

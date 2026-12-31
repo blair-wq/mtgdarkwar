@@ -1,4 +1,110 @@
 {
- "events": [],
- "mutant": null
+ "events": [
+  {
+   "t": 13,
+   "at": "2027-01-01T11:00",
+   "mins": 32,
+   "round": 1
+  },
+  {
+   "t": 13,
+   "at": "2027-01-01T16:00",
+   "mins": 32,
+   "round": 2
+  },
+  {
+   "t": 17,
+   "at": "2027-01-03T19:00"
+  }
+ ],
+ "mutant": null,
+ "vote": {
+  "round": "2026-12-31",
+  "people": [
+   {
+    "id": "emme",
+    "name": "Emme",
+    "art": "emme",
+    "votes": 2,
+    "why": {
+     "en": "Our unsung hero. She's always supportive and encourages everyone to do their research.",
+     "es": "Nuestra heroína en la sombra. Siempre apoya a todos y nos anima a hacer la investigación.",
+     "pt": "Nossa heroína discreta. Está sempre apoiando e incentivando todos a fazer as pesquisas.",
+     "fr": "Notre héroïne de l'ombre. Elle soutient toujours tout le monde et nous encourage à faire nos recherches.",
+     "de": "Unsere stille Heldin. Sie unterstützt immer alle und motiviert uns zur Forschung.",
+     "nl": "Onze stille heldin. Ze steunt iedereen altijd en moedigt ons aan om onderzoek te doen.",
+     "it": "La nostra eroina silenziosa. Ci sostiene sempre e incoraggia tutti a fare le ricerche.",
+     "pl": "Nasza cicha bohaterka. Zawsze wspiera i zachęca wszystkich do badań.",
+     "hu": "A csendes hősünk. Mindig támogat, és mindenkit kutatásra biztat.",
+     "ru": "Наша незаметная героиня. Всегда поддерживает и вдохновляет всех заниматься исследованиями.",
+     "tr": "Gizli kahramanımız. Her zaman destek oluyor ve herkesi araştırma yapmaya teşvik ediyor.",
+     "ar": "بطلتنا المجهولة. تدعم الجميع دائماً وتشجعهم على إجراء الأبحاث.",
+     "vi": "Người hùng thầm lặng của chúng ta. Cô ấy luôn ủng hộ và khuyến khích mọi người nghiên cứu.",
+     "id": "Pahlawan tanpa tanda jasa kita. Dia selalu mendukung dan menyemangati semua orang untuk riset.",
+     "sw": "Shujaa wetu asiyesifiwa. Yeye hutusaidia kila wakati na huwatia moyo wote kufanya utafiti.",
+     "th": "ฮีโร่ผู้อยู่เบื้องหลังของเรา เธอคอยสนับสนุนและให้กำลังใจทุกคนทำวิจัยเสมอ",
+     "ja": "縁の下のヒーロー。いつもみんなを支え、研究を進めるよう励ましてくれます。",
+     "ko": "숨은 영웅이에요. 늘 모두를 응원하고 연구를 하도록 격려해 줘요.",
+     "zh": "我们的幕后英雄。她一直支持大家，鼓励大家做研究。",
+     "zh-TW": "我們的幕後英雄。她一直支持大家，鼓勵大家做研究。"
+    }
+   },
+   {
+    "id": "jonny",
+    "name": "Jonny",
+    "art": "wolf",
+    "votes": 2,
+    "why": {
+     "en": "He's helped people with their marches and improved their setups.",
+     "es": "Ha ayudado a la gente con sus marchas y a mejorar su configuración.",
+     "pt": "Ele ajudou as pessoas com suas marchas e a melhorar a formação.",
+     "fr": "Il a aidé des membres avec leurs marches et amélioré leur configuration.",
+     "de": "Er hat anderen mit ihren Märschen geholfen und ihre Aufstellung verbessert.",
+     "nl": "Hij heeft mensen geholpen met hun marsen en hun opstelling verbeterd.",
+     "it": "Ha aiutato le persone con le loro marce e a migliorare la formazione.",
+     "pl": "Pomógł innym z marszami i ulepszył ich ustawienie.",
+     "hu": "Segített másoknak a meneteikkel, és javított a felállásukon.",
+     "ru": "Он помог людям с маршами и улучшил их расстановку.",
+     "tr": "İnsanlara yürüyüşlerinde yardım etti ve dizilişlerini geliştirdi.",
+     "ar": "ساعد الأعضاء في مسيراتهم وحسّن تشكيلاتهم.",
+     "vi": "Anh ấy đã giúp mọi người về đội quân và cải thiện cách sắp xếp.",
+     "id": "Dia membantu orang-orang dengan march mereka dan memperbaiki susunannya.",
+     "sw": "Amewasaidia watu na vikosi vyao na kuboresha mpangilio wao.",
+     "th": "เขาช่วยคนอื่นเรื่องกองทัพและปรับการจัดทัพให้ดีขึ้น",
+     "ja": "みんなの部隊について手助けし、編成を改善してくれました。",
+     "ko": "다른 사람들의 부대를 도와주고 편성을 개선해 줬어요.",
+     "zh": "他帮助大家配置队列，改进阵容。",
+     "zh-TW": "他幫助大家配置隊列，改進陣容。"
+    }
+   },
+   {
+    "id": "tea",
+    "name": "Tea",
+    "art": null,
+    "votes": 1,
+    "why": {
+     "en": "She was amazing in Duel last week, with double the points of second place.",
+     "es": "Estuvo increíble en el Duelo la semana pasada, con el doble de puntos que el segundo puesto.",
+     "pt": "Ela foi incrível no Duelo da semana passada, com o dobro dos pontos do segundo lugar.",
+     "fr": "Elle a été incroyable au Duel la semaine dernière, avec deux fois plus de points que la deuxième place.",
+     "de": "Sie war letzte Woche im Duell unglaublich, mit doppelt so vielen Punkten wie Platz zwei.",
+     "nl": "Ze was vorige week geweldig in het Duel, met dubbel zoveel punten als de nummer twee.",
+     "it": "È stata incredibile nel Duello della settimana scorsa, con il doppio dei punti del secondo posto.",
+     "pl": "W zeszłym tygodniu była niesamowita w Pojedynku, z dwa razy większą liczbą punktów niż drugie miejsce.",
+     "hu": "Múlt héten elképesztő volt a Párbajban, kétszer annyi ponttal, mint a második helyezett.",
+     "ru": "На прошлой неделе она была великолепна в Дуэли и набрала вдвое больше очков, чем второе место.",
+     "tr": "Geçen hafta Düelloda harikaydı, ikincinin iki katı puan aldı.",
+     "ar": "كانت مذهلة في المبارزة الأسبوع الماضي، بضعف نقاط صاحب المركز الثاني.",
+     "vi": "Cô ấy quá xuất sắc trong Đấu Liên Minh tuần trước, gấp đôi điểm của hạng nhì.",
+     "id": "Dia luar biasa di Duel minggu lalu, dengan poin dua kali lipat dari peringkat kedua.",
+     "sw": "Alikuwa wa ajabu kwenye Duel wiki iliyopita, na pointi mara mbili ya nafasi ya pili.",
+     "th": "เธอสุดยอดมากในการดวลสัปดาห์ที่แล้ว ได้แต้มเป็นสองเท่าของอันดับสอง",
+     "ja": "先週のデュエルで大活躍。2位の2倍のポイントを獲得しました。",
+     "ko": "지난주 결투에서 정말 대단했어요. 2위의 두 배 점수를 얻었어요.",
+     "zh": "她上周在对决中表现惊人，积分是第二名的两倍。",
+     "zh-TW": "她上週在對決中表現驚人，積分是第二名的兩倍。"
+    }
+   }
+  ]
+ }
 }
